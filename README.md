@@ -95,10 +95,9 @@ HKBK College of Engineering, Dept. of ECE, Bengaluru
 - Mohammed Farhan Shariff
 - Mohammed Younus
 - Md Irfan Ulla Khan
-- Marvel
 
-Guide: Dr. Hashinur Islam · Co-guide: Dr. Aryalekshmi B N
+Guide: Dr. Hashinur Islam
+Co-guide: Dr. Aryalekshmi B N
 
-## License
 
-MIT, see [LICENSE](LICENSE).
+
